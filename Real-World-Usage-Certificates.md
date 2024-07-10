@@ -1,4 +1,4 @@
-# Secure Layer Case Study Certificate
+# SecureLayer7 Case Study Certificate
 
 # Lopa Engineering Case Study Certificate 
 
